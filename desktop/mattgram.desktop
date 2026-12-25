@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Mattgram
+Comment=Desktop client for Mattermost
+Exec="@LAUNCHER@"
+Icon=@ICON@
+Terminal=false
+Categories=Network;Chat;
+StartupWMClass=mattgram
