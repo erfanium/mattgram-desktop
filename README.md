@@ -1,15 +1,15 @@
-# Mattgram
+# مت‌گرام
 
-[نسخهٔ فارسی](README.fa.md)
+![نمای کانال و رشته‌گفت‌وگو در مت‌گرام](docs/screenshots/fa-conversation.png)
 
-Mattgram is an unofficial desktop client for Mattermost.
+[نسخهٔ انگلیسی](README.en.md)
 
-- Better right-to-left rendering for Persian and Arabic, including messages with mixed scripts, mentions, and Markdown.
-- Fast on-device search across channels, direct messages, and threads, with message previews and support for Persian and Arabic spelling variants.
-- A compact workspace with threaded replies, bookmarks, and unread badges.
+مت‌گرام یک کلاینت دسکتاپ غیررسمی برای مترموست است.
 
-**Run:** With Node.js 24 LTS, run `npm ci && npm start`, then enter your Mattermost server’s HTTPS URL.
+- نمایش بهتر متن راست‌به‌چپ برای فارسی و عربی، حتی در پیام‌های دوزبانه یا پیام‌های دارای منشن و مارک‌داون.
+- جست‌وجوی سریع روی دستگاه در کانال‌ها، پیام‌های مستقیم و رشته‌گفت‌وگوها، با پیش‌نمایش پیام و پشتیبانی از تفاوت‌های نوشتاری فارسی و عربی.
+- محیطی جمع‌وجور برای پاسخ‌های رشته‌ای، نشانک‌ها و شمارش پیام‌های خوانده‌نشده.
 
-![Mattgram channel and thread](docs/screenshots/en-conversation.png)
+**اجرا:** با نسخهٔ ۲۴ ال‌تی‌اسِ نود جی‌اس، دستور `npm ci && npm start` را اجرا کنید و نشانی `HTTPS` سرور مترموست را وارد کنید.
 
-[See local search in action](docs/screenshots/en-search.png)
+![نمای جست‌وجوی محلی و پیش‌نمایش پیام در مت‌گرام](docs/screenshots/fa-search.png)
